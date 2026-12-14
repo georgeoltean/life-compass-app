@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ro" class="th-light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Life Compass — planificare personală, locală." />
+    <meta name="theme-color" content="#EEF1EE" />
+    <link rel="icon" href="/life-compass-app/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/life-compass-app/apple-touch-icon-180x180.png" />
+    <title>Life Compass</title>
+    <script>
+      // Apply the saved appearance before first paint to avoid a flash of the wrong theme.
+      try {
+        var t = localStorage.getItem('lc-theme') || 'auto'
+        var dark = t === 'dark' || (t === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.className = dark ? 'th-dark' : 'th-light'
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/life-compass-app/assets/index-OTZ9S5FA.js"></script>
+    <link rel="stylesheet" crossorigin href="/life-compass-app/assets/index-BFDp5TrX.css">
+  <link rel="manifest" href="/life-compass-app/manifest.webmanifest"></head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>

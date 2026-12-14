@@ -1,0 +1,1 @@
+import{C as e,G as t,J as n,Y as r,q as i}from"./index-OTZ9S5FA.js";function a(a,o,s=[]){let c=r(o),l=n(null),u=null,d=()=>{u?.unsubscribe(),u=e(a).subscribe({next:e=>{c.value=e,l.value=null},error:e=>{console.error(e),l.value=e}})};return d(),s.length&&t(s,d),i(()=>u?.unsubscribe()),{value:c,error:l}}export{a as t};
