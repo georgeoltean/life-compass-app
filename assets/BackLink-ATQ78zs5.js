@@ -1,0 +1,1 @@
+import{Gt as e,Ht as t,Ut as n,Wt as r,Yt as i,cn as a,ct as o,dn as s,jt as c,kt as l}from"./index-B9UDq6Lt.js";var u=e({__name:`BackLink`,setup(e){let u=c();function d(){window.history.state?.back?u.back():u.push(`/`)}return(e,c)=>(i(),t(`button`,{type:`button`,class:`lnk -ml-1`,onClick:d},[r(l,{name:`left`,size:18}),n(s(a(o)(`nav.back`)),1)]))}});export{u as t};
